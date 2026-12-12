@@ -4,7 +4,7 @@
 
 Computer Engineering at Universidad de Mendoza. I work remote. I hold Italian citizenship, so I can work in the EU.
 
-[Website](https://dinomeschini.com) · [Email](mailto:meschinidino@gmail.com) · [LinkedIn](https://www.linkedin.com/in/dino-meschini/)
+[Website](https://dinomeschini.com) · [Sitio en español](https://dinomeschini.com/es/) · [Email](mailto:meschinidino@gmail.com) · [LinkedIn](https://www.linkedin.com/in/dino-meschini/)
 
 **Open to automation and backend roles, remote, based in Argentina. Start here: [dinomeschini.com](https://dinomeschini.com) · [meschinidino@gmail.com](mailto:meschinidino@gmail.com)**
 
@@ -26,13 +26,13 @@ Recent public work:
 
 | Project | What it does |
 | --- | --- |
-| [lobot](https://github.com/meschinidino/lobot) | A local workbench that edits LLM behavior one neuron at a time. It proves each edit with tests, judges, and a guard. |
+| [lobot](https://github.com/meschinidino/lobot) | A local workbench that edits LLM behavior one neuron at a time and measures each change with a local judge. [Case study](https://dinomeschini.com/projects/lobot/). |
 | [artifex](https://github.com/meschinidino/artifex) | A visual harness for coding agents. You configure a project, run an agent, and see module-level progress and results. |
-| [hermes-finance-skills](https://github.com/meschinidino/hermes-finance-skills) | A multi-agent equity-analysis pipeline over SEC filings. Typed gates check each step. The flow stops when data is missing. |
+| [hermes-finance-skills](https://github.com/meschinidino/hermes-finance-skills) | A multi-agent equity-analysis pipeline over SEC filings. Typed gates check each step. The flow stops when data is missing. [Case study](https://dinomeschini.com/projects/finance-skills-hermes/). |
 | [intra](https://github.com/meschinidino/intra) | A local-first containment layer in Go. It gives people, services, and robots scoped, expiring access. Default is deny. |
 | [agent-trading](https://github.com/meschinidino/agent-trading) | An AI investing agent demo. You invest with plain language. Specs come first. |
 | [agent-wallet](https://github.com/meschinidino/agent-wallet) | A design brief for API wallets that let AI agents spend safely. |
-| [Oravela](https://oravela.pages.dev/) | A multi-tenant HR system for leave, vacations, and attendance. Go backend on PostgreSQL. An agent layer runs HR tasks against company policies and approvals. |
+| Oravela | A multi-tenant HR system for leave, vacations, and attendance. Go backend on PostgreSQL, run on OCI. Wound down in 2026. |
 
 **Want this on your team? [dinomeschini.com](https://dinomeschini.com) · [meschinidino@gmail.com](mailto:meschinidino@gmail.com)**
 
@@ -58,7 +58,7 @@ BC is Before Claude: the years I wrote every line by hand. That base is why the 
 **Fullstack Developer — Universidad de Mendoza, Tesorería** *(Aug 2026 – present)*
 I build features and fixes on the treasury internal system. Java and Spring Boot on the back end. Angular on the front end. MySQL for data.
 
-**Backend Developer — Hapi** *(Oct 2025 – Apr 2026)*
+**Backend Developer — Hapi** *(Aug 2025 – Jul 2026)*
 I moved legacy microservices from JavaScript to Go. I built gRPC APIs on PostgreSQL and MongoDB. We deployed on AWS with Kubernetes.
 
 **Customer Onboarding Operations Intern — Humand** *(Mar 2025 – Jul 2025)*
